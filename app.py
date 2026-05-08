@@ -47,7 +47,7 @@ st.markdown("""
 # 加载模型
 @st.cache_resource
 def load_model():
-    return joblib.load("cr_cadmium_model.pkl")
+    return joblib.load("cr_chromium_model.pkl")
 
 pkg = load_model()
 model = pkg["lgbm_model"]
